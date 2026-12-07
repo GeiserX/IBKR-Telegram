@@ -50,6 +50,21 @@ Fill in `.env` and `config.yaml` before starting, complete the IB Gateway 2FA on
 - [Troubleshooting](https://github.com/GeiserX/IBKR-Telegram/blob/main/docs/troubleshooting.md)
 - [Development](https://github.com/GeiserX/IBKR-Telegram/blob/main/docs/development.md): tests, linting and contributing
 
+## Support this project
+
+**Disclosure.** The links below are affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
+
+- [10% off every paid CoinTracking plan](https://cointracking.info?ref=G962413) with code `G962413`.
+- [Koinly for tracking crypto transactions and preparing tax reports](https://koinly.io/?via=FFF185D5).
+- [20% off your first Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
+- [$20 in starter credit on Railway](https://railway.com?referralCode=QfZlHJ).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard for passive-income apps. Earnings depend on your country, internet provider, and hardware. Its referral links also support the project.
+
+See the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+
+A GitHub star helps others find the project. You can also support it through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser), or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](https://github.com/GeiserX/IBKR-Telegram/blob/main/LICENSE)
