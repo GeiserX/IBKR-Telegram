@@ -52,18 +52,18 @@ Fill in `.env` and `config.yaml` before starting, complete the IB Gateway 2FA on
 
 ## Support this project
 
-**Disclosure.** The provider offers below use affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- [10% off every paid CoinTracking plan](https://cointracking.info?ref=G962413) with code `G962413`.
-- [Koinly for tracking crypto transactions and preparing tax reports](https://koinly.io/?via=FFF185D5).
-- [20% off your first Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
-- [$20 in starter credit on Railway](https://railway.com?referralCode=QfZlHJ).
+- [CoinTracking](https://cointracking.info?ref=G962413): 10% off paid plans with code `G962413`, to track your portfolio and trades.
+- [Koinly](https://koinly.io/?via=FFF185D5): crypto tax reports from your transactions.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a VPS to run the bot around the clock.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan, to run the bot with no server to look after.
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard for passive-income apps. Earnings depend on your country, internet provider, and hardware. Its referral links also support the project.
+See every offer and more ways to support GeiserX at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
-See the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
 
-A GitHub star helps others find the project. You can also support it through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser), or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
