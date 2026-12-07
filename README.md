@@ -50,20 +50,18 @@ Fill in `.env` and `config.yaml` before starting, complete the IB Gateway 2FA on
 - [Troubleshooting](https://github.com/GeiserX/IBKR-Telegram/blob/main/docs/troubleshooting.md)
 - [Development](https://github.com/GeiserX/IBKR-Telegram/blob/main/docs/development.md): tests, linting and contributing
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you want your portfolio records and taxes in order, or the bot running around the clock, these pair well with it:
 
-- [CoinTracking](https://cointracking.info?ref=G962413): 10% off paid plans with code `G962413`, to track your portfolio and trades.
-- [Koinly](https://koinly.io/?via=FFF185D5): crypto tax reports from your transactions.
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a VPS to run the bot around the clock.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan, to run the bot with no server to look after.
+- **[CoinTracking](https://cointracking.info?ref=G962413)** — track your portfolio and trades; **10% off** paid plans with code `G962413`.
+- **[CoinLedger](https://coinledger.io?fpr=yzipn7)** — crypto tax reports from your transactions; **10% off** with code `CRYPTOTAX10`.
+- **[Koinly](https://koinly.io/?via=FFF185D5)** — crypto tax reports from your wallets and exchanges.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a VPS to run the bot around the clock; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-See every offer and more ways to support GeiserX at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
-
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
