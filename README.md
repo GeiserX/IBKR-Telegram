@@ -52,7 +52,7 @@ Fill in `.env` and `config.yaml` before starting, complete the IB Gateway 2FA on
 
 ## Support this project
 
-**Disclosure.** The links below are affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
+**Disclosure.** The provider offers below use affiliate links. The maintainer may earn a commission if you sign up or buy through them, at no extra cost to you.
 
 - [10% off every paid CoinTracking plan](https://cointracking.info?ref=G962413) with code `G962413`.
 - [Koinly for tracking crypto transactions and preparing tax reports](https://koinly.io/?via=FFF185D5).
