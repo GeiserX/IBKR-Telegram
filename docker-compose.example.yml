@@ -19,7 +19,7 @@ services:
       - trading
 
   ibkr-telegram:
-    image: drumsergio/ibkr-telegram:0.1.35
+    image: drumsergio/ibkr-telegram:0.1.36
     container_name: ibkr-telegram
     restart: unless-stopped
     environment:
