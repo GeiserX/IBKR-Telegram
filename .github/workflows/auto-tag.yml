@@ -7,6 +7,11 @@ on:
 permissions:
   contents: write
 
+# One release at a time, so two merges cannot pick the same tag.
+concurrency:
+  group: auto-tag
+  cancel-in-progress: false
+
 jobs:
   tag:
     name: Bump patch version
@@ -26,6 +31,11 @@ jobs:
           if [ -z "$LATEST" ]; then
             echo "new_tag=v0.0.1" >> $GITHUB_OUTPUT
             exit 0
+          fi
+          # A re-run of an old commit must not become the newest release.
+          if ! git merge-base --is-ancestor "$LATEST" HEAD; then
+            echo "::error::$LATEST is newer than this commit; nothing to release."
+            exit 1
           fi
           # Strip v prefix, split into major.minor.patch
           VERSION="${LATEST#v}"
