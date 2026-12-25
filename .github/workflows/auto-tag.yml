@@ -11,12 +11,13 @@ jobs:
   tag:
     name: Bump patch version
     runs-on: ubuntu-latest
+    outputs:
+      new_tag: ${{ steps.bump.outputs.new_tag }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          token: ${{ secrets.PAT }}
 
       - name: Get latest tag and bump patch
         id: bump
@@ -34,23 +35,32 @@ jobs:
           NEW_PATCH=$((PATCH + 1))
           echo "new_tag=v${MAJOR}.${MINOR}.${NEW_PATCH}" >> $GITHUB_OUTPUT
 
-      - name: Sync pyproject.toml version and create tag
+      - name: Create tag
+        env:
+          NEW_TAG: ${{ steps.bump.outputs.new_tag }}
         run: |
-          NEW_TAG="${{ steps.bump.outputs.new_tag }}"
-          VERSION="${NEW_TAG#v}"
-          # Tag the current HEAD BEFORE the version bump.
-          # This ensures the tag points to a commit without [skip ci],
-          # so the tag push triggers Docker Publish.
           git tag "$NEW_TAG"
-          CURRENT=$(grep -oP '(?<=^version = ")[^"]+' pyproject.toml)
-          if [ "$CURRENT" != "$VERSION" ]; then
-            sed -i "s/^version = \".*\"/version = \"$VERSION\"/" pyproject.toml
-            # Keep the image pin the README quick start copies on the new release.
-            sed -i "s|image: drumsergio/ibkr-telegram:.*|image: drumsergio/ibkr-telegram:$VERSION|" docker-compose.example.yml
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add pyproject.toml docker-compose.example.yml
-            git commit -m "chore: bump version to $NEW_TAG [skip ci]"
-            git push origin main
-          fi
           git push origin "$NEW_TAG"
+
+  # A tag pushed with GITHUB_TOKEN starts no other workflow, so call them here.
+  docker:
+    name: Docker
+    needs: tag
+    permissions:
+      contents: read
+      packages: write
+    uses: ./.github/workflows/docker-publish.yml
+    with:
+      tag: ${{ needs.tag.outputs.new_tag }}
+    secrets:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+
+  release:
+    name: Release
+    needs: tag
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release.yml
+    with:
+      tag: ${{ needs.tag.outputs.new_tag }}
